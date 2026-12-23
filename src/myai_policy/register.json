@@ -1,0 +1,1389 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-23",
+  "title": "Malaysia AI Governance Register",
+  "disclaimer": "This register is a navigator and readiness aid, not legal advice. It summarizes public sources and does not replace the instruments themselves or advice from qualified Malaysian counsel. Entries marked proposed, closed_consultation or announced are not law.",
+  "instruments": [
+    {
+      "id": "pdpa-2010",
+      "title": "Personal Data Protection Act 2010 (Act 709)",
+      "short_title": "PDPA 2010",
+      "issuer": "Parliament of Malaysia / Personal Data Protection Commissioner",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "binding_law",
+      "category": "statute",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2010-06-10",
+      "date_precision": "day",
+      "effective": "2013-11-15",
+      "summary": "Malaysia's principal data-protection statute. It applies to personal data used in commercial transactions and sets out the seven data-protection principles, data-subject rights, cross-border transfer rules and enforcement powers. It was amended in 2024; the amendments are recorded separately.",
+      "why_it_matters": "Most Malaysian AI systems that touch customers, employees or other individuals process personal data, so the PDPA is the main binding law in scope even though it is technology-neutral.",
+      "key_points": [
+        "Applies to personal data processed in commercial transactions, subject to statutory exemptions including federal and state governments.",
+        "Seven principles: General, Notice and Choice, Disclosure, Security, Retention, Data Integrity and Access.",
+        "Section 129 permits transfers of personal data outside Malaysia only where specified conditions are met.",
+        "The 2024 amendment added a Data Protection Officer requirement, data-breach notification, data portability and direct security obligations for data processors, phased in through 1 June 2025."
+      ],
+      "sources": [
+        {
+          "label": "JPDP: Personal Data Protection Act 2010",
+          "url": "https://www.pdp.gov.my/en/akta/pdp-act-2010-en/"
+        },
+        {
+          "label": "JPDP: PDPA 2010 reprint (2026)",
+          "url": "https://www.pdp.gov.my/en/akta/personal-data-protection-act-2010-reprint/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "personal-data",
+        "privacy"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-amendment-2024",
+      "title": "Personal Data Protection (Amendment) Act 2024 (Act A1727)",
+      "short_title": "PDPA Amendment 2024",
+      "issuer": "Parliament of Malaysia",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "binding_law",
+      "category": "statute",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2024-10-17",
+      "date_precision": "day",
+      "effective": "2025-01-01",
+      "effective_note": "Staged commencement under P.U. (B) 522: 1 Jan 2025, 1 Apr 2025 and 1 Jun 2025.",
+      "summary": "Amends Act 709 to introduce a mandatory Data Protection Officer role (s.12A), a personal data breach notification duty (s.12B), data portability (s.43a), direct security-principle duties for data processors and higher penalties. Royal Assent was given on 9 October 2024.",
+      "why_it_matters": "These amendments change vendor contracts, incident response, privacy operations and data-processing agreements for AI systems that process personal data.",
+      "key_points": [
+        "Section 6 (DPO and breach notification) commenced 1 June 2025.",
+        "Section 9 (data portability) commenced 1 June 2025.",
+        "Section 5(1a) extends the Security Principle to data processors, with penalties up to RM1,000,000 and/or three years' imprisonment for security-principle breaches.",
+        "Breach-notification contraventions under s.12B(3) carry a fine up to RM250,000 and/or up to two years' imprisonment.",
+        "The definition of 'personal data breach' covers loss, misuse and unauthorised access of personal data."
+      ],
+      "sources": [
+        {
+          "label": "Act A1727 (PDF)",
+          "url": "https://pdp.gov.my/wp-content/uploads/2024/11/Act-A1727.pdf"
+        },
+        {
+          "label": "JPDP: Personal Data Protection (Amendment) Act 2024",
+          "url": "https://www.pdp.gov.my/en/akta/personal-data-protection-amendment-act-2024/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "amendment",
+        "dpo",
+        "breach-notification",
+        "data-portability"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-commencement-2024",
+      "title": "Personal Data Protection (Amendment) Act 2024: Appointment of Date of Coming into Operation (P.U. (B) 522)",
+      "short_title": "PDPA commencement notice 2024",
+      "issuer": "Minister of Digital, Malaysia",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "subsidiary_legislation",
+      "category": "commencement_notice",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2024-12-24",
+      "date_precision": "day",
+      "effective": "2025-01-01",
+      "summary": "Gazetted commencement notice for the PDPA 2024 amendments. The notice is dated 19 December 2024 and gazetted on 24 December 2024.",
+      "why_it_matters": "It fixes the three compliance dates for the DPO, breach-notification, portability, processor-security and related amendments.",
+      "key_points": [
+        "1 January 2025: sections 7, 11, 13 and 14 come into force.",
+        "1 April 2025: sections 2, 3, 4, 5, 8, 10 and 12 come into force.",
+        "1 June 2025: sections 6 and 9 (DPO, breach notification and data portability) come into force."
+      ],
+      "sources": [
+        {
+          "label": "P.U. (B) 522 (PDF)",
+          "url": "https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "commencement",
+        "timeline"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-regulations-2013",
+      "title": "Personal Data Protection Regulations 2013",
+      "short_title": "PDPA Regulations 2013",
+      "issuer": "Personal Data Protection Commissioner",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "subsidiary_legislation",
+      "category": "regulation",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2013-11-14",
+      "date_precision": "day",
+      "effective": "2013-11-15",
+      "summary": "Subsidiary regulations made under Act 709 covering data-user registration, data-access and correction requests, notices and related procedural requirements. Read together with the Act and any amending instruments.",
+      "why_it_matters": "Operational privacy processes such as handling access or correction requests and maintaining records must follow these procedural rules.",
+      "key_points": [
+        "Sets procedural requirements for data access and correction requests.",
+        "Prescribes forms and fees for certain filings.",
+        "Must be read in light of the 2024 amendments and later guidance."
+      ],
+      "sources": [
+        {
+          "label": "JPDP: Personal Data Protection Regulations 2013",
+          "url": "https://www.pdp.gov.my/en/akta/personal-data-protection-regulations-2013/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "regulations",
+        "procedure"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-standard-2015",
+      "title": "Personal Data Protection Standard 2015",
+      "short_title": "PDPA Standard 2015",
+      "issuer": "Personal Data Protection Commissioner",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "regulatory_guidance",
+      "category": "standard",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2015-12-23",
+      "date_precision": "day",
+      "summary": "Commissioner-issued security and retention standard for data users, setting minimum measures in areas such as governance, access control, backups and disposal.",
+      "why_it_matters": "It gives a concrete baseline for the Security and Retention Principles that apply to personal data used by AI systems.",
+      "key_points": [
+        "Establishes minimum security standards for data users.",
+        "Covers organisational accountability, access controls, backups, transfer and disposal.",
+        "Apply together with later Commissioner circulars and guidelines."
+      ],
+      "sources": [
+        {
+          "label": "JPDP: Personal Data Protection Standard 2015",
+          "url": "https://www.pdp.gov.my/en/akta/personal-data-protection-standard-2015/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "security",
+        "standard"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-dpo-guideline-2025",
+      "title": "Personal Data Protection Guideline on the Appointment of Data Protection Officer (DPO)",
+      "short_title": "DPO Guideline 2025",
+      "issuer": "Personal Data Protection Commissioner",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "regulatory_guidance",
+      "category": "guideline",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2025-02-25",
+      "date_precision": "day",
+      "summary": "Guideline on the appointment, role and responsibilities of a Data Protection Officer under section 12A of Act 709. Version 1.0 was issued on 25 February 2025.",
+      "why_it_matters": "It supplies the thresholds and operational expectations for deciding whether to appoint a DPO, including for AI-driven processing.",
+      "key_points": [
+        "DPO required where processing involves personal data of more than 20,000 data subjects.",
+        "DPO required where processing involves sensitive personal data, including financial information, of more than 10,000 data subjects.",
+        "DPO required where activities require regular and systematic monitoring of personal data.",
+        "Both data controllers and data processors may be subject to the requirement."
+      ],
+      "sources": [
+        {
+          "label": "DPO Guideline (PDF)",
+          "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DPO_ENG.pdf"
+        },
+        {
+          "label": "JPDP: DPO Guideline page",
+          "url": "https://www.pdp.gov.my/en/akta/personal-data-protection-guidelines-on-the-appointment-of-data-protection-officer-dpo/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "dpo",
+        "governance"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-dbn-guideline-2025",
+      "title": "Personal Data Protection Guideline on Data Breach Notification (DBN)",
+      "short_title": "Data Breach Notification Guideline 2025",
+      "issuer": "Personal Data Protection Commissioner",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "regulatory_guidance",
+      "category": "guideline",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2025-02-25",
+      "date_precision": "day",
+      "summary": "Guideline on the section 12B duty to notify the Commissioner and affected individuals of a personal data breach. Version 1.0 was issued on 25 February 2025.",
+      "why_it_matters": "AI-related incidents such as prompt-injection data leakage or misconfigured training data can be personal data breaches; this guideline sets the clock and content of notifications.",
+      "key_points": [
+        "Notify the Commissioner within 72 hours after becoming aware of a notifiable personal data breach.",
+        "Notify affected individuals without unnecessary delay and not later than 7 days after the initial notification to the Commissioner.",
+        "Keep a register of breaches, including those that did not meet the notification threshold, for at least two years from the notification date.",
+        "Where a DPO is mandatory, the DPO is the main contact point for the Commissioner's inquiries."
+      ],
+      "sources": [
+        {
+          "label": "DBN Guideline (PDF)",
+          "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf"
+        },
+        {
+          "label": "JPDP: DBN Guideline page",
+          "url": "https://www.pdp.gov.my/en/akta/personal-data-protection-guidelines-on-data-breach-notification-dbn/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "breach-notification",
+        "incident-response"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-cbpdt-guideline-2025",
+      "title": "Personal Data Protection Guidelines on Cross-Border Transfer of Personal Data (CBPDT)",
+      "short_title": "Cross-Border Transfer Guideline 2025",
+      "issuer": "Personal Data Protection Commissioner",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "regulatory_guidance",
+      "category": "guideline",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2025-04-29",
+      "date_precision": "day",
+      "summary": "Guideline on transfers of personal data outside Malaysia under section 129 of Act 709, including due-diligence and contractual expectations for recipients. Version 1.0 was issued on 29 April 2025.",
+      "why_it_matters": "Most cloud AI services process or store data outside Malaysia, so a transfer assessment and safeguards are usually needed before sending personal data to a foreign model or API endpoint.",
+      "key_points": [
+        "Identify whether a transfer outside Malaysia occurs and which section 129 condition applies.",
+        "Conduct transfer due diligence on the recipient and jurisdiction.",
+        "Put safeguards and contractual terms in place and keep records of transfers.",
+        "Consider onward transfers and remote access from outside Malaysia."
+      ],
+      "sources": [
+        {
+          "label": "CBPDT Guideline (PDF)",
+          "url": "https://www.pdp.gov.my/wp-content/uploads/2025/08/BUKU-GARIS-PANDUAN-PEMINDAHAN-DATA-PERIBADI-RENTAS-SEMPADAN-CBPDT-BI.pdf"
+        },
+        {
+          "label": "JPDP: CBPDT Guideline page",
+          "url": "https://www.pdp.gov.my/en/akta/personal-data-protection-guidelines-on-cross-border-transfer-of-personal-data-cbpdt/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "cross-border",
+        "cloud",
+        "vendors"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-dpia-guideline-2026",
+      "title": "Data Protection Impact Assessment Guideline (DPIA)",
+      "short_title": "DPIA Guideline 2026",
+      "issuer": "Department of Personal Data Protection (JPDP)",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "regulatory_guidance",
+      "category": "guideline",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-04-30",
+      "date_precision": "day",
+      "summary": "Guideline explaining when a Data Protection Impact Assessment is required and how to carry it out, using the DEICA methodology, with templates and record-keeping expectations.",
+      "why_it_matters": "DPIA is the central documented risk assessment for AI systems that process personal data at scale, involve sensitive data or make automated decisions.",
+      "key_points": [
+        "Quantitative triggers include processing more than 20,000 data subjects or sensitive personal data, including financial information, of more than 10,000 data subjects.",
+        "Qualitative factors, including automated decision-making and profiling, can also trigger a DPIA regardless of data volumes.",
+        "A completed DPIA is valid for two years and must then be refreshed.",
+        "Maintain DPIA records and documents for at least two years after the processing operation ceases.",
+        "Report results to senior management, implement risk mitigation and monitor continuously."
+      ],
+      "sources": [
+        {
+          "label": "DPIA Guideline (PDF)",
+          "url": "https://www.pdp.gov.my/wp-content/uploads/2026/04/Data-Protection-Impact-Assessment-Guideline-DPIA.pdf"
+        },
+        {
+          "label": "JPDP: DPIA Guideline page",
+          "url": "https://www.pdp.gov.my/en/akta/data-protection-impact-assessment-guideline-dpia/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "dpia",
+        "risk-assessment"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-dpbd-guideline-2026",
+      "title": "Data Protection by Design Guideline (DPbD)",
+      "short_title": "Data Protection by Design Guideline 2026",
+      "issuer": "Department of Personal Data Protection (JPDP)",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "voluntary_guidance",
+      "category": "guideline",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-04-30",
+      "date_precision": "day",
+      "summary": "Guidance on embedding data-protection safeguards into the design and development of systems and products, rather than retrofitting them after launch.",
+      "why_it_matters": "It is directly relevant to how AI features, prompts, datasets and logs are designed so that minimisation, access control and retention are built in.",
+      "key_points": [
+        "Treat data protection as a design requirement across the product or system lifecycle.",
+        "Apply data minimisation, access control and retention-by-default to planned processing.",
+        "Document design decisions and risk assessments.",
+        "Read alongside the DPIA, DPO and ADMP guidelines."
+      ],
+      "sources": [
+        {
+          "label": "DPbD Guideline (PDF)",
+          "url": "https://www.pdp.gov.my/wp-content/uploads/2026/04/Data-Protection-By-Design-Guideline-DpbD.pdf"
+        },
+        {
+          "label": "JPDP: DPbD Guideline page",
+          "url": "https://www.pdp.gov.my/en/akta/data-protection-by-design-guideline-dpbd/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "privacy-by-design",
+        "engineering"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "pdpa-admp-guideline-2026",
+      "title": "Automated Decision-Making and Profiling Guideline (ADMP)",
+      "short_title": "ADMP Guideline 2026",
+      "issuer": "Department of Personal Data Protection (JPDP)",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "regulatory_guidance",
+      "category": "guideline",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-04-30",
+      "date_precision": "day",
+      "summary": "Guideline on applying the PDPA to automated decision-making and profiling, including the ADMP threshold, the role of the DPO, DPIA linkage and best practices when AI is used in ADMP.",
+      "why_it_matters": "It is JPDP's most direct AI guidance to date and signals the regulator's expectations for credit scoring, hiring, pricing and other consequential automated decisions.",
+      "key_points": [
+        "ADMP threshold is met where the outcome may have legal effects on, or significantly affect, the data subject.",
+        "ADMP is a qualitative factor that triggers a DPIA regardless of data volume.",
+        "The DPO should oversee ADMP systems and act as the point of contact for data-subject rights.",
+        "AI best practices include informing individuals of AI use in privacy notices, training staff, mitigating over-reliance, designating reviewers and not relying on AI as the sole factor in decisions about individuals."
+      ],
+      "sources": [
+        {
+          "label": "ADMP Guideline (PDF)",
+          "url": "https://www.pdp.gov.my/wp-content/uploads/2026/04/Automated-Decision-Making-And-Profiling-Guideline-ADMP.pdf"
+        },
+        {
+          "label": "JPDP: ADMP Guideline page",
+          "url": "https://www.pdp.gov.my/en/akta/automated-decision-making-and-profiling-guideline-admp/"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "admp",
+        "ai",
+        "profiling"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "jpdp-ai-pdp-framework-consultation-2026",
+      "title": "Public Consultation Paper No. 1/2026: Artificial Intelligence (AI) and Personal Data Protection Framework",
+      "short_title": "Draft AI and Personal Data Protection Framework",
+      "issuer": "Department of Personal Data Protection (JPDP)",
+      "jurisdiction": "MY",
+      "status": "closed_consultation",
+      "legal_effect": "proposed_guidance",
+      "category": "consultation_paper",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-10-05",
+      "date_precision": "day",
+      "consultation_closed": "2026-10-23",
+      "summary": "Proposed framework on how the PDPA applies across the AI lifecycle, from planning and development to deployment, monitoring and decommissioning. It addresses lawful processing, transparency, vendor due diligence, cross-border transfers, data-subject rights, security, governance and risk assessments.",
+      "why_it_matters": "If finalized, it will guide how organisations apply Act 709 to both in-house and procured AI systems; it is not yet final law or guidance.",
+      "key_points": [
+        "Uses of AI do not create a separate legal basis for processing personal data.",
+        "Privacy notices should explain AI use where AI makes or supports decisions, recommendations, predictions or personalised outputs.",
+        "Vendor due diligence and contractual arrangements should address retention, reuse for model training, processors and cross-border transfers.",
+        "Organisations should run risk and impact assessments, maintain documentation and provide channels for data-subject rights.",
+        "AI-related personal data breaches remain subject to section 12B of the PDPA."
+      ],
+      "sources": [
+        {
+          "label": "Consultation Paper No. 1/2026 (PDF)",
+          "url": "https://pdp.gov.my/ppdpv1/wp-content/uploads/2026/10/Public_Consultation_Paper_No_1_2026_Personal_Data_Protection_Framework.pdf"
+        },
+        {
+          "label": "JPDP: Consultation announcement",
+          "url": "https://pdp.gov.my/en/public-consultation-paper-no-1-2026-artificial-intelligence-ai-and-personal-data-protection-framework"
+        },
+        {
+          "label": "UPC: Consultation page",
+          "url": "https://upc.mpc.gov.my/view-consultation/296"
+        }
+      ],
+      "tags": [
+        "pdpa",
+        "ai",
+        "proposed",
+        "consultation"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "personal_data"
+        ]
+      }
+    },
+    {
+      "id": "aige-2024",
+      "title": "National Guidelines on Artificial Intelligence Governance and Ethics (AIGE)",
+      "short_title": "AIGE 2024",
+      "issuer": "Ministry of Science, Technology and Innovation (MOSTI)",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "voluntary_guidance",
+      "category": "guideline",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2024-09-20",
+      "date_precision": "day",
+      "summary": "Malaysia's national voluntary guidelines on AI governance and ethics, launched on 20 September 2024. They set out seven AI principles and governance expectations for organisations using or developing AI.",
+      "why_it_matters": "AIGE is the reference baseline that later Malaysian AI guidance, including AICE and sectoral expectations, builds on, even though it is not legally binding.",
+      "key_points": [
+        "Seven principles include fairness, accountability, transparency, human benefit, privacy and security, and reliability.",
+        "Governance recommendations cover strategy, human oversight, risk management and stakeholder engagement.",
+        "AIGE is voluntary; the same conduct may still be required by the PDPA, sector rules or contract.",
+        "AICE was later issued to help organisations translate AIGE into practice."
+      ],
+      "sources": [
+        {
+          "label": "AIGE overview and principles (AI Malaysia Berhad)",
+          "url": "https://ai.gov.my/governance/"
+        }
+      ],
+      "tags": [
+        "ai",
+        "guidelines",
+        "ethics",
+        "voluntary"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "aice-2026",
+      "title": "Voluntary Artificial Intelligence Code of Ethics (AICE)",
+      "short_title": "AI Code of Ethics (AICE)",
+      "issuer": "AI Malaysia Berhad (National AI Office)",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "voluntary_guidance",
+      "category": "guideline",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-07",
+      "date_precision": "month",
+      "summary": "A voluntary, non-binding code that helps organisations translate the seven AIGE principles into practical implementation across the AI lifecycle. It is intended for organisations, AI developers, deployers and researchers.",
+      "why_it_matters": "AICE is the government's operational bridge from principles to practice; adopting it is a signal of good faith but does not replace legal obligations.",
+      "key_points": [
+        "Voluntary and non-binding; complements existing legal and regulatory frameworks.",
+        "Covers the design, development, deployment and use of AI systems across sectors.",
+        "May be reviewed and updated as Malaysia's AI governance landscape evolves.",
+        "Published by AI Malaysia Berhad, which replaced the National AI Office."
+      ],
+      "sources": [
+        {
+          "label": "AICE page and download form",
+          "url": "https://ai.gov.my/governance/ai-code-of-ethics-aice"
+        },
+        {
+          "label": "OECD AI policy dashboard entry",
+          "url": "https://oecd.ai/en/dashboards/policy-initiatives/voluntary-ai-code-of-ethics-aice"
+        }
+      ],
+      "tags": [
+        "ai",
+        "ethics",
+        "voluntary",
+        "code"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "boardroom-primer-2026",
+      "title": "Boardroom Primer to AI Adoption and Governance",
+      "short_title": "Boardroom Primer",
+      "issuer": "AI Malaysia Berhad (National AI Office)",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "voluntary_guidance",
+      "category": "guideline",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-07",
+      "date_precision": "month",
+      "summary": "Voluntary guidance for board members, directors and senior management on overseeing AI adoption and governance. It supports Initiative E14 (AI-Aware Stewardship) under AI Nation 2030.",
+      "why_it_matters": "It gives directors a practical structure for board-level AI oversight and readiness assessment, which is increasingly expected even where not mandated.",
+      "key_points": [
+        "Covers AI fundamentals, pre-adoption considerations, governance and board oversight, and a board AI readiness maturity assessment.",
+        "Designed for non-technical board members and senior leaders.",
+        "Voluntary and non-binding; creates no legal or regulatory obligations.",
+        "May be reviewed and updated over time."
+      ],
+      "sources": [
+        {
+          "label": "Boardroom Primer page and download form",
+          "url": "https://ai.gov.my/governance/boardroom-primer-to-ai-adoption-and-governance/"
+        }
+      ],
+      "tags": [
+        "ai",
+        "board",
+        "governance",
+        "voluntary"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "public_company"
+        ]
+      }
+    },
+    {
+      "id": "national-ai-action-plan-2026-2030",
+      "title": "National AI Action Plan 2026-2030 (AI Nation 2030)",
+      "short_title": "National AI Action Plan 2026-2030",
+      "issuer": "Government of Malaysia / AI Malaysia Berhad",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "national_policy",
+      "category": "strategy",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-07-28",
+      "date_precision": "day",
+      "summary": "Five-year national implementation plan for AI, launched with AI Malaysia Berhad on 28 July 2026. It sets out initiatives across adoption, talent, innovation, governance and public-sector use.",
+      "why_it_matters": "It signals the government's policy direction and the initiatives (including AI-Aware Stewardship, E14) that will shape later guidance and public-sector expectations.",
+      "key_points": [
+        "Not a source of private-sector legal duties by itself.",
+        "Includes Initiative E14, AI-Aware Stewardship, supported by the Boardroom Primer.",
+        "Implementation is led by AI Malaysia Berhad, the entity that replaced the National AI Office.",
+        "The plan is available in English and Bahasa Malaysia."
+      ],
+      "sources": [
+        {
+          "label": "AI Nation 2030 action plan",
+          "url": "https://ai.gov.my/aiactionplan2030"
+        },
+        {
+          "label": "Fact sheet",
+          "url": "https://ai.gov.my/faq/national-ai-action-plan-2026-2030-fact-sheet/"
+        }
+      ],
+      "tags": [
+        "ai",
+        "policy",
+        "strategy"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "ai-malaysia-berhad-2026",
+      "title": "AI Malaysia Berhad (National AI Office)",
+      "short_title": "AI Malaysia Berhad",
+      "issuer": "Government of Malaysia",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "national_policy",
+      "category": "institution",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-07-28",
+      "date_precision": "day",
+      "summary": "Institution launched on 28 July 2026 to lead implementation of the National AI Action Plan 2026-2030 and the country's AI agenda, replacing the National AI Office (NAIO).",
+      "why_it_matters": "It is the issuer of AICE and the Boardroom Primer and the government body to watch for forthcoming AI governance guidance and the AI Governance Bill.",
+      "key_points": [
+        "Launched by the Prime Minister on 28 July 2026.",
+        "Six strategic functions span AI strategy, governance and adoption.",
+        "Builds on NAIO's work, including AICE and the Boardroom Primer.",
+        "Identified priorities as of December 2026 include the AI Governance Bill and an AI safety institute."
+      ],
+      "sources": [
+        {
+          "label": "AI Malaysia Berhad FAQ",
+          "url": "https://ai.gov.my/faq/ai-malaysia-berhad"
+        },
+        {
+          "label": "Launch press release (Ministry of Digital)",
+          "url": "https://mydigital.gov.my/official-launch-of-ai-malaysia"
+        },
+        {
+          "label": "Bernama: AI Malaysia priorities (Sept 2026)",
+          "url": "https://www.bernama.com/en/general/news.php?id=2606395"
+        }
+      ],
+      "tags": [
+        "ai",
+        "institution",
+        "policy"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "ai-governance-bill-2026",
+      "title": "Proposed AI Governance Bill (public consultation)",
+      "short_title": "AI Governance Bill (proposed)",
+      "issuer": "Ministry of Digital / AI Malaysia Berhad",
+      "jurisdiction": "MY",
+      "status": "proposed",
+      "legal_effect": "proposed_law",
+      "category": "bill_consultation",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-07-10",
+      "date_precision": "day",
+      "consultation_closed": "2026-07-31",
+      "status_note": "Not tabled in Parliament as of 23 December 2026. The government has signalled a target to table it in the first quarter of 2027; timing can change.",
+      "summary": "A draft AI bill released for public consultation from 10 to 31 July 2026. It is not law. The government has said it intends to table the bill in Parliament, with an announced target of the first quarter of 2027.",
+      "why_it_matters": "If enacted, it would be Malaysia's first AI-specific statute and could add obligations for AI developers and deployers beyond the PDPA and sector rules. Until then, it should be tracked, not treated as binding.",
+      "key_points": [
+        "Not law: consultation closed on 31 July 2026 and no bill had been tabled as of 23 December 2026.",
+        "The government has announced a target of tabling the bill in the first quarter of 2027.",
+        "Any obligations, definitions and regulator powers will only be known from the tabled and enacted text.",
+        "Organisations should keep AI inventory and governance records that would also help if the bill is enacted."
+      ],
+      "sources": [
+        {
+          "label": "UPC: consultation page",
+          "url": "https://upc.mpc.gov.my/view-consultation/264"
+        },
+        {
+          "label": "Bernama: Bill to be tabled early next year (Oct 2026)",
+          "url": "https://www.bernama.com/en/general/news.php?id=2627235"
+        },
+        {
+          "label": "Bernama: AI Malaysia priorities (Sept 2026)",
+          "url": "https://www.bernama.com/en/general/news.php?id=2606395"
+        }
+      ],
+      "tags": [
+        "ai",
+        "proposed",
+        "bill",
+        "consultation"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "bnm-ai-discussion-paper-2025",
+      "title": "Discussion Paper on Artificial Intelligence in the Malaysian Financial Sector",
+      "short_title": "BNM AI Discussion Paper 2025",
+      "issuer": "Bank Negara Malaysia (BNM)",
+      "jurisdiction": "MY",
+      "status": "closed_consultation",
+      "legal_effect": "proposed_guidance",
+      "category": "consultation_paper",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2025-08-05",
+      "date_precision": "day",
+      "consultation_closed": "2025-10-17",
+      "summary": "BNM discussion paper seeking feedback on AI use in the Malaysian financial sector, including governance, risk management, consumer protection and supervision. Feedback closed on 17 October 2025.",
+      "why_it_matters": "It shows the regulator's thinking and the issues it considers material for AI in finance, but it is a consultation paper, not binding regulation.",
+      "key_points": [
+        "Feedback was invited by 17 October 2025.",
+        "BNM received 113 responses, about 80% from financial service providers.",
+        "A feedback statement was published on 19 November 2026 (recorded separately).",
+        "Existing BNM technology risk, outsourcing and consumer-protection expectations continue to apply to AI use."
+      ],
+      "sources": [
+        {
+          "label": "BNM: discussion paper announcement",
+          "url": "https://www.bnm.gov.my/news/discussion-paper-on-artificial-intelligence-in-the-malaysian-financial-sector/"
+        },
+        {
+          "label": "BNM: discussion paper (PDF)",
+          "url": "https://bnm.gov.my/media/rk1hh3rc/dp_artificial_intelligence_in_the_financial_sector.pdf"
+        }
+      ],
+      "tags": [
+        "ai",
+        "financial",
+        "bnm",
+        "consultation"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "financial"
+        ]
+      }
+    },
+    {
+      "id": "bnm-ai-feedback-statement-2026",
+      "title": "Feedback Statement on the Discussion Paper on Artificial Intelligence in the Malaysian Financial Sector",
+      "short_title": "BNM AI Feedback Statement 2026",
+      "issuer": "Bank Negara Malaysia (BNM)",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "non_binding_statement",
+      "category": "feedback_statement",
+      "ai_specific": true,
+      "applies_in_malaysia": "direct",
+      "issued": "2026-11-19",
+      "date_precision": "day",
+      "summary": "BNM's summary of feedback and its response on AI in the financial sector. BNM states that it is not introducing AI-specific regulation at this stage and will instead provide clarity progressively within existing expectations.",
+      "why_it_matters": "This is the current marker for Malaysia's financial-sector AI rulemaking: no standalone AI regulation from BNM for now, and existing technology-risk, outsourcing, consumer-protection and governance expectations remain the reference.",
+      "key_points": [
+        "113 respondents, about 80% financial service providers, including 37 banks, 42 insurers and 12 payment service providers.",
+        "BNM is not introducing AI-specific regulation at this stage.",
+        "Existing BNM expectations continue to apply; further clarity will be provided progressively.",
+        "Governance, risk management, data and third-party oversight remain the core supervisory themes."
+      ],
+      "sources": [
+        {
+          "label": "BNM: feedback statement announcement",
+          "url": "https://www.bnm.gov.my/news/feedback-statement-artificial-intelligence-ai-in-the-malaysian-financial-sector/"
+        },
+        {
+          "label": "BNM: feedback statement (PDF)",
+          "url": "https://www.bnm.gov.my/media/gnxdjt3h/fs-ai-fs.pdf"
+        }
+      ],
+      "tags": [
+        "ai",
+        "financial",
+        "bnm",
+        "supervision"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "financial"
+        ]
+      }
+    },
+    {
+      "id": "sc-technology-risk-management-2024",
+      "title": "Securities Commission Malaysia: Guidelines on Technology Risk Management",
+      "short_title": "SC Technology Risk Management Guidelines 2024",
+      "issuer": "Securities Commission Malaysia (SC)",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "regulatory_guidance",
+      "category": "guideline",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2024-08-19",
+      "date_precision": "day",
+      "summary": "SC guidelines on technology risk management for capital market entities, originally issued on 1 August 2023 and revised on 19 August 2024. The revised guidelines include AI and machine-learning principles in Appendix 3.",
+      "why_it_matters": "For capital market entities, these guidelines are the most concrete regulatory expectations for AI accountability, explainability, fairness and reliability.",
+      "key_points": [
+        "Where relevant, capital market entities should adopt the Guiding Principles for AI and machine learning in Appendix 3.",
+        "Principles include accountability, transparency and explainability, fairness and non-discrimination, and practical accuracy and reliability.",
+        "Expectations cover validation and testing, third-party AI oversight and contingency plans for interrupted AI capability.",
+        "The revised guidelines took effect on 19 August 2024 (some transitional arrangements may apply to specific requirements)."
+      ],
+      "sources": [
+        {
+          "label": "SC: Guidelines on Technology Risk Management (PDF)",
+          "url": "https://www.sc.com.my/api/documentms/download.ashx?id=2f253636-07dd-4355-b89e-010b2ef581c1"
+        },
+        {
+          "label": "SC: technology risk management page",
+          "url": "https://www.sc.com.my/regulation/guidelines/technology-risk-management"
+        }
+      ],
+      "tags": [
+        "ai",
+        "capital-market",
+        "sc",
+        "risk-management"
+      ],
+      "last_verified": "2026-12-23",
+      "relevance": {
+        "all": [
+          "uses_ai",
+          "capital_market"
+        ]
+      }
+    },
+    {
+      "id": "asean-ai-governance-guide-2024",
+      "title": "ASEAN Guide on AI Governance and Ethics (1st Edition)",
+      "short_title": "ASEAN AI Governance Guide",
+      "issuer": "ASEAN Digital Ministers' Meeting",
+      "jurisdiction": "ASEAN",
+      "status": "final",
+      "legal_effect": "voluntary_guidance",
+      "category": "guideline",
+      "ai_specific": true,
+      "applies_in_malaysia": "context_only",
+      "issued": "2024-02-02",
+      "date_precision": "day",
+      "summary": "Regional voluntary guide for organisations developing and deploying AI in ASEAN. It sets out principles and implementation guidance aimed at a trustworthy AI ecosystem.",
+      "why_it_matters": "It provides regional context and a common reference for cross-border AI governance, but it does not itself create Malaysian legal obligations.",
+      "key_points": [
+        "Voluntary guidance for AI developers, deployers and users in ASEAN.",
+        "Covers principles such as transparency, fairness, security, human-centricity and accountability.",
+        "Provides practical implementation guidance and is not a substitute for Malaysian law.",
+        "Useful for aligning group-wide AI policies across ASEAN operations."
+      ],
+      "sources": [
+        {
+          "label": "ASEAN Guide on AI Governance and Ethics (PDF, 1st edition)",
+          "url": "https://asean.org/wp-content/uploads/2024/02/ASEAN-Guide-on-AI-Governance-and-Ethics_beautified_201223_v2.pdf"
+        }
+      ],
+      "tags": [
+        "ai",
+        "asean",
+        "regional",
+        "voluntary"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "online-safety-act-2025",
+      "title": "Online Safety Act 2025 (Act 866)",
+      "short_title": "Online Safety Act 2025",
+      "issuer": "Parliament of Malaysia / Ministry of Communications",
+      "jurisdiction": "MY",
+      "status": "final",
+      "legal_effect": "binding_law",
+      "category": "statute",
+      "ai_specific": false,
+      "applies_in_malaysia": "direct",
+      "issued": "2025-05-22",
+      "date_precision": "day",
+      "effective": "2026-01-01",
+      "summary": "An Act imposing duties on online service providers in relation to online safety, including harmful content and user-protection measures. It received Royal Assent on 6 May 2025, was gazetted on 22 May 2025 and came into force on 1 January 2026.",
+      "why_it_matters": "It is adjacent to AI governance: platforms and services that use AI for content moderation, recommendation or user interaction may need to align those systems with online-safety duties and regulator codes.",
+      "key_points": [
+        "Imposes duties on online service providers and related entities.",
+        "Contains content, notice, complaint and regulator-notification mechanisms.",
+        "Came into force on 1 January 2026 by commencement notice dated 8 December 2025.",
+        "Not AI-specific; whether and how it applies depends on whether the service is an online service covered by the Act."
+      ],
+      "sources": [
+        {
+          "label": "Act 866 (PDF)",
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2867049_BI/Act%20866-Online%20Safety%20Act%202025.pdf"
+        },
+        {
+          "label": "Commencement notice P.U. (B) 449/2025 (PDF)",
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3240953/PUB449_2025.pdf"
+        }
+      ],
+      "tags": [
+        "online",
+        "platforms",
+        "content",
+        "adjacent"
+      ],
+      "last_verified": "2026-12-23"
+    }
+  ],
+  "obligations": [
+    {
+      "id": "pdpa-lawful-basis",
+      "instrument_id": "pdpa-2010",
+      "title": "Establish a lawful basis and limit processing to notified purposes",
+      "level": "required",
+      "legal_basis": "ss.6, 7 and 40",
+      "requirement": "Identify the purpose of processing personal data and ensure it is lawful, directly related, adequate and not excessive. Process sensitive personal data only with explicit consent or another statutory condition.",
+      "applies_when": "personal_data",
+      "checklist": [
+        "Map each AI use case to the personal data it processes and its purpose.",
+        "Record whether processing relies on consent or another basis under the PDPA.",
+        "Check whether sensitive personal data is involved and, if so, obtain explicit consent or identify the applicable statutory condition.",
+        "Review whether using a vendor's AI model reuses customer data for any purpose beyond the notified processing."
+      ]
+    },
+    {
+      "id": "pdpa-notice",
+      "instrument_id": "pdpa-2010",
+      "title": "Give clear privacy notices covering AI-driven processing",
+      "level": "required",
+      "legal_basis": "s.7; ADMP Guideline para 10.2.3",
+      "requirement": "Provide clear and accessible written notice of the purposes for which personal data is collected and used. Where AI supports automated decision-making or profiling, explain the use of AI in concise terms and how the outcome affects the individual.",
+      "applies_when": "personal_data",
+      "checklist": [
+        "Review your notice for whether it mentions AI, automated decision-making, profiling, recommendations or personalised outputs.",
+        "List the categories of personal data used and the third parties or AI service providers involved.",
+        "Update the notice before deploying a new AI purpose not covered by the existing notice.",
+        "Make the notice easy to find and understand, without excessive technical detail."
+      ]
+    },
+    {
+      "id": "pdpa-security",
+      "instrument_id": "pdpa-amendment-2024",
+      "title": "Apply security safeguards to personal data and cover processors",
+      "level": "required",
+      "legal_basis": "ss.5(1a), 9 (as amended)",
+      "requirement": "Take practical steps to protect personal data from unauthorised access, use, modification, loss or disclosure. Data processors must also comply with the Security Principle, so contracts and vendor controls need to reflect that duty.",
+      "applies_when": "personal_data",
+      "checklist": [
+        "Include data-security terms in contracts with AI vendors, processors and cloud providers.",
+        "Apply access controls, encryption and logging to data used for training, fine-tuning, prompts and retrieval.",
+        "Prevent staff from submitting personal data to unauthorised external AI tools or APIs.",
+        "Test security measures and maintain incident-response procedures."
+      ]
+    },
+    {
+      "id": "pdpa-retention",
+      "instrument_id": "pdpa-2010",
+      "title": "Retain personal data only as long as necessary",
+      "level": "required",
+      "legal_basis": "s.10",
+      "requirement": "Do not keep personal data longer than necessary for the purpose or as required by law, and take reasonable steps to destroy or permanently delete it when no longer needed.",
+      "applies_when": "personal_data",
+      "checklist": [
+        "Set retention periods for prompts, logs, training data, evaluation data and model outputs.",
+        "Check whether vendors retain data for model training, abuse monitoring or backups and whether that can be configured.",
+        "Document and operate deletion or anonymisation procedures, including for backups and caches.",
+        "Ensure contracts state retention periods and return or disposal obligations."
+      ]
+    },
+    {
+      "id": "pdpa-rights",
+      "instrument_id": "pdpa-2010",
+      "title": "Operate data-subject access, correction and objection processes",
+      "level": "required",
+      "legal_basis": "Part II of Act 709.",
+      "requirement": "Handle data-access, correction and related requests under the PDPA, including where personal data is used or generated through AI systems.",
+      "applies_when": "personal_data",
+      "checklist": [
+        "Provide a clear channel for access, correction and other data-subject requests.",
+        "Check whether you can locate personal data derived from prompts, outputs, logs or retrieved context.",
+        "Verify and correct inaccurate personal data and address recurring sources of inaccuracy.",
+        "Train staff and vendors to escalate AI-related requests."
+      ]
+    },
+    {
+      "id": "pdpa-dpo",
+      "instrument_id": "pdpa-amendment-2024",
+      "title": "Appoint a Data Protection Officer where thresholds are met",
+      "level": "required",
+      "legal_basis": "s.12A (in force 1 June 2025); DPO Guideline (25 February 2025), para 4.2",
+      "requirement": "Appoint one or more DPOs if processing involves personal data of more than 20,000 data subjects, sensitive personal data (including financial information) of more than 10,000 data subjects, or regular and systematic monitoring of personal data.",
+      "applies_when": {
+        "all": [
+          "personal_data",
+          {
+            "any": [
+              "large_scale",
+              "sensitive_scale",
+              "regular_monitoring"
+            ]
+          }
+        ]
+      },
+      "checklist": [
+        "Count data subjects across systems, not per database, to test the 20,000 and 10,000 thresholds.",
+        "Check whether sensitive personal data, including financial information, is processed for more than 10,000 data subjects.",
+        "Assess whether AI monitoring, analytics or tracking amounts to regular and systematic monitoring.",
+        "If a DPO is required, appoint one, publish contact details, give them access to senior management and involve them in AI projects and DPIAs."
+      ]
+    },
+    {
+      "id": "pdpa-portability",
+      "instrument_id": "pdpa-amendment-2024",
+      "title": "Prepare for data-portability requests",
+      "level": "required",
+      "legal_basis": "s.43a (in force 1 June 2025)",
+      "requirement": "A data subject may, by written electronic notice, request transmission of their personal data to another data controller, subject to technical feasibility and compatibility of data format. Transmission must be completed within the prescribed period.",
+      "applies_when": "personal_data",
+      "checklist": [
+        "Identify machine-readable export formats for data held in AI-adjacent systems.",
+        "Assess technical feasibility and format compatibility before responding to a request.",
+        "Set an internal process for receiving electronic requests and completing transmissions within the applicable period.",
+        "Protect the security, confidentiality and integrity of exported data."
+      ]
+    },
+    {
+      "id": "pdpa-breach",
+      "instrument_id": "pdpa-amendment-2024",
+      "title": "Notify personal data breaches and keep a breach register",
+      "level": "required",
+      "legal_basis": "s.12B (in force 1 June 2025); DBN Guideline (25 February 2025), paras 7.1, 9.1, 14.1",
+      "requirement": "Notify the Commissioner within 72 hours after becoming aware of a notifiable personal data breach, notify affected individuals no later than 7 days after that notification, and keep breach records for at least two years.",
+      "applies_when": "personal_data",
+      "checklist": [
+        "Update incident-response playbooks to include AI-specific scenarios such as data leakage through prompts, retrieval or vendor systems.",
+        "Ensure vendors and processors must notify you promptly so the 72-hour clock can be met.",
+        "Prepare notification templates for the Commissioner and affected individuals.",
+        "Keep a breach register, including non-notifiable incidents, for at least two years."
+      ]
+    },
+    {
+      "id": "pdpa-cross-border",
+      "instrument_id": "pdpa-2010",
+      "title": "Assess and safeguard cross-border transfers",
+      "level": "required",
+      "legal_basis": "s.129; CBPDT Guideline (29 April 2025)",
+      "requirement": "Ensure any transfer of personal data outside Malaysia satisfies a section 129 condition, with due diligence on the recipient and appropriate safeguards and records.",
+      "applies_when": {
+        "all": [
+          "personal_data",
+          "cross_border"
+        ]
+      },
+      "checklist": [
+        "Map where AI vendors store and process data, including remote access from outside Malaysia.",
+        "Identify the section 129 basis for each transfer and record it.",
+        "Conduct due diligence on the recipient and jurisdiction and put contractual safeguards and transfer terms in place.",
+        "Cover onward transfers and review them when the vendor or subprocessor changes."
+      ]
+    },
+    {
+      "id": "pdpa-dpia",
+      "instrument_id": "pdpa-dpia-guideline-2026",
+      "title": "Carry out and maintain a DPIA for high-risk processing",
+      "level": "required",
+      "legal_basis": "DPIA Guideline (30 April 2026), paras 7.5-7.6, 11.2 and 12.1; ADMP Guideline para 6.1",
+      "requirement": "Carry out a DPIA where processing is likely to result in high risk, including quantitative thresholds or qualitative factors such as automated decision-making and profiling. Report results to senior management, implement mitigations, refresh the DPIA after two years and retain records for at least two years after processing ceases.",
+      "applies_when": {
+        "all": [
+          "personal_data",
+          {
+            "any": [
+              "large_scale",
+              "sensitive_scale",
+              "automated_decisions",
+              "regular_monitoring",
+              "high_risk_processing"
+            ]
+          }
+        ]
+      },
+      "checklist": [
+        "Screen each AI use case for the 20,000 personal-data and 10,000 sensitive-data thresholds.",
+        "Screen qualitative factors, including automated decision-making or profiling that may significantly affect individuals.",
+        "Run a DPIA using the JPDP template or DEICA methodology and document risks and mitigations.",
+        "Get senior management sign-off, track mitigation actions and schedule review at least every two years or on material change.",
+        "Retain the DPIA and supporting records for at least two years after the processing ends."
+      ]
+    },
+    {
+      "id": "pdpa-dpbd",
+      "instrument_id": "pdpa-dpbd-guideline-2026",
+      "title": "Embed data protection by design in AI systems",
+      "level": "recommended",
+      "legal_basis": "DPbD Guideline (30 April 2026)",
+      "requirement": "Build data-protection safeguards into the design of systems and AI features, including minimisation, access control and retention by default.",
+      "applies_when": "personal_data",
+      "checklist": [
+        "Include privacy requirements in design reviews and AI use-case approval.",
+        "Collect and prompt with the minimum personal data needed for the purpose.",
+        "Set secure defaults for logging, retention and sharing.",
+        "Document design decisions and link them to the DPIA."
+      ]
+    },
+    {
+      "id": "pdpa-admp",
+      "instrument_id": "pdpa-admp-guideline-2026",
+      "title": "Govern automated decision-making and profiling involving individuals",
+      "level": "recommended",
+      "legal_basis": "ADMP Guideline (30 April 2026), paras 5-7 and 10.2",
+      "requirement": "Where automated decision-making or profiling may have legal or significant effects on individuals, involve the DPO, carry out a DPIA, explain AI use in privacy notices, mitigate over-reliance, train staff and provide competent human reviewers. AI must not be the sole factor in decisions concerning a data subject.",
+      "applies_when": {
+        "all": [
+          "personal_data",
+          "automated_decisions"
+        ]
+      },
+      "checklist": [
+        "Inventory automated decisions and profiling, including credit, hiring, pricing, access to services and content decisions.",
+        "Assess whether each meets the ADMP threshold of legal or significant effects.",
+        "Involve the DPO and carry out a DPIA.",
+        "Disclose AI use in the privacy notice and explain how individuals can exercise their rights.",
+        "Assign trained human reviewers and ensure AI is not the sole factor in decisions about individuals.",
+        "Train relevant personnel on risk assessment, compliance and the limitations of the AI system."
+      ]
+    },
+    {
+      "id": "pdpa-sensitive",
+      "instrument_id": "pdpa-2010",
+      "title": "Apply stricter safeguards to sensitive personal data",
+      "level": "required",
+      "legal_basis": "s.40; ADMP Guideline para 8",
+      "requirement": "Process sensitive personal data only with explicit consent or another permitted statutory condition, and apply stronger technical and organisational safeguards.",
+      "applies_when": "sensitive_data",
+      "checklist": [
+        "Identify sensitive personal data, including health, biometric, political and financial information where applicable.",
+        "Obtain explicit consent or document the statutory condition relied on.",
+        "Apply encryption and stricter access controls to training, prompt and log data.",
+        "Assess necessity and proportionality before using sensitive data in AI systems."
+      ]
+    },
+    {
+      "id": "aige-principles",
+      "instrument_id": "aige-2024",
+      "title": "Apply the AIGE seven principles and governance practices",
+      "level": "recommended",
+      "legal_basis": "AIGE (20 September 2024)",
+      "requirement": "Use AIGE as a voluntary baseline for responsible AI governance, covering principles, human oversight, risk management and stakeholder engagement.",
+      "applies_when": "uses_ai",
+      "checklist": [
+        "Map your AI use cases against the seven AIGE principles.",
+        "Assign accountable owners and human-oversight arrangements for each AI system.",
+        "Include AI risks in enterprise risk management and internal policies.",
+        "Record how stakeholder concerns and affected groups are considered."
+      ]
+    },
+    {
+      "id": "aice-implement",
+      "instrument_id": "aice-2026",
+      "title": "Use AICE to operationalise ethical AI practices",
+      "level": "recommended",
+      "legal_basis": "AICE (July 2026)",
+      "requirement": "Apply the voluntary AICE across the AI lifecycle to translate AIGE principles into practical, consistent and accountable practices.",
+      "applies_when": "uses_ai",
+      "checklist": [
+        "Adopt AICE internally or map existing AI ethics practices to it.",
+        "Cover design, development, deployment and use of AI systems.",
+        "Review AICE periodically as it is updated.",
+        "Keep voluntary adoption separate from mandatory legal compliance."
+      ]
+    },
+    {
+      "id": "sc-ai-principles",
+      "instrument_id": "sc-technology-risk-management-2024",
+      "title": "Adopt the SC AI and machine-learning principles",
+      "level": "required",
+      "legal_basis": "Guidelines on Technology Risk Management (revised 19 August 2024), para 2.04 and Appendix 3",
+      "requirement": "Capital market entities should, where relevant, adopt the guiding principles for AI and machine learning: accountability, transparency and explainability, fairness and non-discrimination, and practical accuracy and reliability. Apply validation, testing, third-party oversight and contingency arrangements.",
+      "applies_when": {
+        "all": [
+          "uses_ai",
+          "capital_market"
+        ]
+      },
+      "checklist": [
+        "Assign board and senior-management accountability for AI systems.",
+        "Document the purpose, limitations and explainability of AI models, especially where they support customer outcomes.",
+        "Test for accuracy, bias and unintended discrimination before deployment and on an ongoing basis.",
+        "Perform due diligence on third-party AI providers and maintain contingency plans if AI capability is interrupted.",
+        "Keep validation and testing records available for supervisory review."
+      ]
+    },
+    {
+      "id": "bnm-ai-governance",
+      "instrument_id": "bnm-ai-feedback-statement-2026",
+      "title": "Apply existing BNM expectations to AI use",
+      "level": "recommended",
+      "legal_basis": "BNM AI Feedback Statement (19 November 2026); existing BNM technology risk, outsourcing, governance and consumer-protection expectations",
+      "requirement": "BNM is not introducing AI-specific regulation at this stage. Financial institutions should apply existing governance, technology-risk, outsourcing, data and consumer-protection expectations to AI, and monitor further BNM clarity.",
+      "applies_when": {
+        "all": [
+          "uses_ai",
+          "financial"
+        ]
+      },
+      "checklist": [
+        "Cover AI in board-approved technology and operational risk frameworks.",
+        "Include AI vendors in outsourcing and third-party risk management.",
+        "Assess customer-outcome risks such as unfair treatment, errors and lack of explainability.",
+        "Maintain AI inventory, validation, monitoring and incident-response records.",
+        "Track future BNM publications for progressive clarity."
+      ]
+    },
+    {
+      "id": "board-ai-oversight",
+      "instrument_id": "boardroom-primer-2026",
+      "title": "Establish board-level AI oversight and readiness",
+      "level": "recommended",
+      "legal_basis": "Boardroom Primer to AI Adoption and Governance (July 2026)",
+      "requirement": "Boards and senior management should understand AI fundamentals, consider governance before adoption, oversee AI systems and assess board readiness using the Primer.",
+      "applies_when": {
+        "all": [
+          "uses_ai",
+          "public_company"
+        ]
+      },
+      "checklist": [
+        "Add AI governance to board or board-committee oversight.",
+        "Ask management for an AI inventory, risk assessment, material incidents and third-party dependencies.",
+        "Review whether AI policies and approval processes cover staff AI use and procured AI services.",
+        "Use the Primer's board readiness maturity assessment to identify gaps and priorities."
+      ]
+    },
+    {
+      "id": "asean-ai-guide",
+      "instrument_id": "asean-ai-governance-guide-2024",
+      "title": "Consider the ASEAN AI Governance and Ethics Guide for regional alignment",
+      "level": "recommended",
+      "legal_basis": "ASEAN Guide on AI Governance and Ethics (1st Edition, 2 February 2024)",
+      "requirement": "Use the voluntary regional guide to align AI policies across ASEAN operations, while continuing to comply with Malaysian law.",
+      "applies_when": "uses_ai",
+      "checklist": [
+        "Compare group AI policies with the ASEAN guide's principles and implementation guidance.",
+        "Identify where other ASEAN markets impose additional requirements.",
+        "Treat the guide as context, not as a substitute for Malaysian law."
+      ]
+    }
+  ],
+  "profiles": {
+    "startup": {
+      "description": "Early-stage company using AI with customer or employee personal data; no large-scale or regulated activity assumed.",
+      "triggers": [
+        "uses_ai",
+        "personal_data"
+      ]
+    },
+    "enterprise": {
+      "description": "Larger organisation processing personal data at scale and transferring data to overseas AI services.",
+      "triggers": [
+        "uses_ai",
+        "personal_data",
+        "large_scale",
+        "cross_border"
+      ]
+    },
+    "fintech": {
+      "description": "Financial service provider supervised by BNM, using AI at scale with cross-border processing.",
+      "triggers": [
+        "uses_ai",
+        "personal_data",
+        "large_scale",
+        "cross_border",
+        "financial"
+      ]
+    },
+    "capital_market": {
+      "description": "Capital market entity supervised by the Securities Commission Malaysia, using AI with cross-border processing.",
+      "triggers": [
+        "uses_ai",
+        "personal_data",
+        "cross_border",
+        "capital_market"
+      ]
+    },
+    "board": {
+      "description": "Listed or large organisation where board oversight is relevant; technology or data processing may be outsourced.",
+      "triggers": [
+        "uses_ai",
+        "personal_data",
+        "public_company"
+      ]
+    }
+  },
+  "triggers": {
+    "uses_ai": "Organisation uses, develops, procures or deploys AI systems in Malaysia (including embedded AI features).",
+    "personal_data": "Organisation processes personal data in commercial transactions.",
+    "sensitive_data": "Organisation processes sensitive personal data, including health, biometric, political or financial information where applicable.",
+    "large_scale": "Organisation processes personal data of more than 20,000 data subjects.",
+    "sensitive_scale": "Organisation processes sensitive personal data, including financial information, of more than 10,000 data subjects.",
+    "regular_monitoring": "Organisation carries out regular and systematic monitoring of personal data.",
+    "automated_decisions": "Organisation uses automated decision-making or profiling that may have legal effects on, or significantly affect, individuals.",
+    "cross_border": "Organisation transfers personal data outside Malaysia or sends it to an AI service that stores or processes it outside Malaysia.",
+    "financial": "Organisation is a financial institution supervised by Bank Negara Malaysia.",
+    "capital_market": "Organisation is a capital market entity supervised by the Securities Commission Malaysia.",
+    "public_company": "Organisation is a listed company or has a board and senior management with AI oversight responsibilities.",
+    "high_risk_processing": "Processing is otherwise likely to result in a high risk to the protection of personal data."
+  }
+}

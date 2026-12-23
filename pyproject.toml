@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myai-policy"
+version = "0.1.0"
+description = "Machine-readable, source-linked register of Malaysia's AI governance instruments, with a compliance checklist CLI and zero-dependency MCP server."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Adeeb5"}]
+keywords = ["malaysia", "ai-governance", "policy", "mcp", "compliance", "pdpa"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Legal Industry",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+myai_policy = ["register.json"]
+
+[project.scripts]
+myai-policy = "myai_policy.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Adeeb5/my-policy"
+Issues = "https://github.com/Adeeb5/my-policy/issues"
