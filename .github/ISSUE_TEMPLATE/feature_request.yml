@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an improvement to the CLI, MCP server, register format, or docs
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and what is missing or awkward?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the behaviour you would like. Keep the zero-dependency and not-legal-advice constraints in mind.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

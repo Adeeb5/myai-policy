@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this register, CLI, or MCP server in research or a public report, please cite it using these metadata."
+type: software
+title: "myai-policy: machine-readable Malaysia AI governance register"
+abstract: "A source-linked register of Malaysia's AI governance instruments, with a triggered compliance checklist CLI and a zero-dependency MCP server. Not legal advice."
+authors:
+  - family-names: "Adeeb"
+    given-names: "Adeeb5"
+    alias: "Adeeb5"
+    website: "https://github.com/Adeeb5"
+version: 0.1.0
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/Adeeb5/myai-policy"
+url: "https://pypi.org/project/myai-policy/"
+keywords:
+  - Malaysia
+  - AI governance
+  - PDPA
+  - compliance
+  - MCP
+  - policy-as-code

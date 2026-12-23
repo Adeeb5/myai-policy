@@ -1,6 +1,9 @@
 # myai-policy
 
 [![tests](https://github.com/Adeeb5/myai-policy/actions/workflows/ci.yml/badge.svg)](https://github.com/Adeeb5/myai-policy/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/myai-policy.svg)](https://pypi.org/project/myai-policy/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A machine-readable, source-linked register of **Malaysia's AI governance instruments**, with:
 
@@ -23,17 +26,28 @@ Malaysia's AI rules are spread across the PDPA (as amended by Act A1727), JPDP g
 - checklist questions are triggered by plain facts about your organisation (for example `automated_decisions`, `cross_border`, `financial`);
 - there are **no runtime dependencies** — Python 3.11+ standard library only.
 
+## Trust and provenance
+
+- **Open source:** MIT licensed; no runtime dependencies; Python 3.11+ standard library only.
+- **Sourced and dated:** every register entry has a primary source URL and a `last_verified` date. The 2026-12-23 check found 42 unique source URLs: 39 reachable, 3 bot-blocked (not broken), 0 broken.
+- **Proposed is not law:** proposed instruments and closed consultations stay on a watchlist and can never carry obligations; the validator and tests enforce this.
+- **No redistribution:** the project links to and summarises public documents rather than redistributing copyrighted source texts. See the [source and data policy](docs/DATA_POLICY.md).
+- **Tested and reviewed:** CI runs on Python 3.11, 3.12 and 3.13; report vulnerabilities through the [security policy](SECURITY.md); corrections are welcome through the issue templates.
+- **Not legal advice:** checklist output is a review prompt, not a legal opinion or certification.
+
 ## Quickstart
 
 ```bash
 python3 -m venv .venv
 . .venv/bin/activate
-pip install -e .
+pip install myai-policy
 myai-policy validate
 myai-policy list
 myai-policy show pdpa-dpo-guideline-2025
 myai-policy checklist --profile startup
 ```
+
+From a source checkout, install in editable mode instead: `pip install -e .`
 
 Example: a fintech startup building credit-assessment AI gets a checklist that adds the DPO, DPIA, ADMP and BNM sections:
 
@@ -78,6 +92,16 @@ Available triggers: `uses_ai`, `personal_data`, `sensitive_data`, `large_scale`,
 
 Profiles are a starting point, not a compliance determination. Use `--trigger` to add facts as they become true.
 
+## Install from source
+
+```bash
+git clone https://github.com/Adeeb5/myai-policy.git
+cd myai-policy
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e .
+```
+
 ## MCP server
 
 The MCP server speaks newline-delimited JSON-RPC 2.0 over stdio and has four tools:
@@ -93,24 +117,26 @@ Example configuration for clients that use an `mcpServers` map:
 {
   "mcpServers": {
     "myai-policy": {
-      "command": "/absolute/path/to/venv/bin/myai-policy",
+      "command": "myai-policy",
       "args": ["mcp"]
     }
   }
 }
 ```
 
+If your MCP client does not inherit your shell `PATH`, use the absolute path to the installed executable instead (for example `/path/to/venv/bin/myai-policy`) or use `python -m myai_policy` with argument `mcp`.
+
 Claude Code:
 
 ```bash
-claude mcp add myai-policy -- /absolute/path/to/venv/bin/myai-policy mcp
+claude mcp add myai-policy -- myai-policy mcp
 ```
 
 Codex CLI (`~/.codex/config.toml`):
 
 ```toml
 [mcp_servers.myai-policy]
-command = "/absolute/path/to/venv/bin/myai-policy"
+command = "myai-policy"
 args = ["mcp"]
 ```
 
@@ -180,19 +206,14 @@ Trigger expressions are a trigger name, `{"all": [...]}` or `{"any": [...]}`, ne
 
 ## Contributing
 
-Corrections and new sources are welcome. Please:
+Corrections and new sources are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full workflow and [docs/DATA_POLICY.md](docs/DATA_POLICY.md) for source rules. In short:
 
 1. Edit `src/myai_policy/register.json` and add a primary source URL.
 2. Mark `proposed`/`closed_consultation` entries as `proposed_*`, never as binding law, and do not attach obligations to them.
 3. Update `last_verified` only for entries you actually checked.
-4. Run:
+4. Run `myai-policy validate` and `python -m unittest discover -s tests -v`.
 
-```bash
-PYTHONPATH=src python3 -m unittest discover -s tests -v
-PYTHONPATH=src python3 -m myai_policy validate
-```
-
-Do not paste or redistribute copyrighted source documents. Links, bibliographic metadata, short attributed excerpts and your own summaries are fine.
+Do not paste or redistribute copyrighted source documents. Links, bibliographic metadata, short attributed excerpts and your own summaries are fine. By participating, you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Limits
 
@@ -203,4 +224,11 @@ Do not paste or redistribute copyrighted source documents. Links, bibliographic 
 
 ## License
 
-MIT
+[MIT](LICENSE). Code and the structured register data are released under MIT; third-party source documents remain subject to their own terms.
+
+## Changelog and citation
+
+- [CHANGELOG.md](CHANGELOG.md) records releases.
+- [CITATION.cff](CITATION.cff) provides citation metadata.
+- [SECURITY.md](SECURITY.md) explains how to report vulnerabilities privately.
+- PyPI: <https://pypi.org/project/myai-policy/>

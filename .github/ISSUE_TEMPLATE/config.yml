@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Adeeb5/myai-policy/security/advisories/new
+    about: Please report security issues privately, not in a public issue.
+  - name: Read the source and data policy
+    url: https://github.com/Adeeb5/myai-policy/blob/main/docs/DATA_POLICY.md
+    about: How sources, verification dates, and legal-effect labels are handled.

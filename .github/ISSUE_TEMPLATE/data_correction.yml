@@ -1,0 +1,36 @@
+name: Data correction
+description: Report an incorrect, missing, changed, or out-of-date entry in the register
+title: "[data] "
+labels: ["data"]
+body:
+  - type: input
+    id: instrument
+    attributes:
+      label: Instrument id or title
+      placeholder: pdpa-dpo-guideline-2025
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Explain the error or change, and quote or link the relevant wording.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source URL
+      description: Official regulator, ministry, gazette, or programme link.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Publication or revision date
+      placeholder: 2025-02-25
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else that helps verify the correction. Do not paste full copyrighted documents.
