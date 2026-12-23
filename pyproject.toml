@@ -34,5 +34,5 @@ myai_policy = ["register.json"]
 myai-policy = "myai_policy.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/Adeeb5/my-policy"
-Issues = "https://github.com/Adeeb5/my-policy/issues"
+Homepage = "https://github.com/Adeeb5/myai-policy"
+Issues = "https://github.com/Adeeb5/myai-policy/issues"

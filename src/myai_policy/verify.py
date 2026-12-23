@@ -7,7 +7,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import Any
 
-USER_AGENT = "myai-policy/0.1 (source-link check; +https://github.com/Adeeb5/my-policy)"
+USER_AGENT = "myai-policy/0.1 (source-link check; +https://github.com/Adeeb5/myai-policy)"
 
 
 def check_url(url: str, timeout: float = 15.0) -> dict[str, Any]:
