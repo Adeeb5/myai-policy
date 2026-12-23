@@ -1,5 +1,7 @@
 # myai-policy
 
+[![tests](https://github.com/Adeeb5/myai-policy/actions/workflows/ci.yml/badge.svg)](https://github.com/Adeeb5/myai-policy/actions/workflows/ci.yml)
+
 A machine-readable, source-linked register of **Malaysia's AI governance instruments**, with:
 
 - a small CLI for searching instruments and building an obligation checklist;
